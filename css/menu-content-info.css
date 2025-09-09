@@ -1,0 +1,52 @@
+/* ====== menu-content-info.css ====== */
+
+/* Модальное окно «Состав» */
+#compositionModal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Верхняя половина – картинка */
+
+/* Нижняя половина – текст */
+.modal-info-block {
+    padding: 20px;
+    font-family: 'proxima-nova', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.modal-info-block h3 {
+    margin-left: 10px;
+    text-align: left;
+}
+
+.modal-strong {
+    display: inline-block;
+    min-width: 90px;
+}
+
+/* Кнопка «Закрыть» */
+.checkout-btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    font-family: 'Inter';
+}
+
+.checkout-btn:hover {
+    background-color: var(--primary-dark);
+}

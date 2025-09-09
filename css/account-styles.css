@@ -1,0 +1,687 @@
+/* account-/css/fa-styles.css */
+.menu-view-options p {
+    width: 80%;
+}
+
+.account-sections {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+#goBackBtn {
+    display: none !important;
+}
+
+#goBackBtn.visible {
+    display: inline-block !important;
+}
+
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.alert-success {
+    background-color: var(--agree);
+    border: 1px solid var(--white);
+}
+
+.alert-danger {
+    background-color: var(--white);
+    color: var(--brown);
+    border: 1px solid var(--white);
+}
+
+.alert-danger p {
+    margin: 5px 0;
+    padding: 0;
+}
+
+/* Стили для страницы аккаунта */
+.menu-view-text {
+    margin: 0;
+    padding: 5px 0;
+    line-height: 1.4;
+}
+
+/* Адаптивные стили для мобильных устройств */
+@media (max-width: 768px) {
+    .menu-view-text {
+        max-width: 80%;
+        font-size: 14px;
+    }
+}
+
+/* Стили для форм в аккаунте */
+.account-section {
+    flex: 1;
+    background: var(--bg-light);
+    padding: 30px;
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.account-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: flex;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var (--text-color);
+}
+
+.form-group input:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+.form-group input:disabled {
+    background-color: var(--white);
+    color: var (--light-text);
+}
+
+/* Стили для страницы заказов */
+.tab-content {
+    display: none;
+}
+.tab-content.active {
+    display: block;
+}
+
+.order-items {
+    display: none;
+}
+
+.order-header {
+    display: flex;
+    font-size: 14px;
+    font-family: 'proxima-nova', sans-serif;
+    justify-content: space-evenly;
+    align-items: center;
+    background: var(--bg-light);
+    gap: 5px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.order-id {
+    font-weight: bold;
+    color: var(--primary-color);
+    min-width: 50px;
+    white-space: pre-wrap;
+    word-break: break-word;
+    line-height: 1.3;
+}
+
+.order-date {
+    color: var (--light-text);
+    font-size: 14px;
+    min-width: 50px;
+    white-space: pre-wrap;
+    word-break: break-word;
+    line-height: 1.3;
+}
+
+.order-status {
+    padding: 8px 8px;
+    color: var(--white);
+    background-color: var(--accent-color);
+    border: none;
+    border-radius: 4px;
+    transition: background 0.3s;
+    font-family: 'proxima-nova';
+    font-size: 14px;
+    text-align: center;
+    flex: 0 0 auto;
+}
+
+.order-total {
+    font-weight: bold;
+    min-width: 60px;
+    text-align: right;
+    flex: 0 0 auto;
+}
+
+.order-toggle-icon {
+    min-width: 20px;
+    flex: 0 0 auto;
+    text-align: center;
+}
+
+.order-product {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px !important;
+    border-bottom: 1px dashed var(--white);
+    border-radius: 5px;
+    background-color: var(--bg-light);
+}
+
+.product-name {
+    flex: 1;
+    min-width: 90px;
+}
+
+.product-quantity {
+    color: var (--light-text);
+    margin-left: 10px;
+    min-width: 90px;
+    text-align: right;
+}
+
+.repeat-order-form {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.menu-tabs-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+    background: var(--white);
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    opacity: 1;
+    visibility: visible;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    margin: 0 10px;
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--light-text);
+    cursor: pointer;
+    transition: all 1s ease;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+    color: var(--primary-color);
+    border-bottom-color: var(--primary-color);
+}
+
+.status-btn.disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.order-customer-info {
+    padding: 8px 15px;
+    background: var(--bg-light);
+    border-radius: 5px;
+    display: flex;
+    gap: 15px;
+    font-size: 14px;
+    color: var(--light-text);
+    justify-content: space-evenly;
+    margin: 10px 0;
+}
+
+.order-customer-info span {
+    display: flex;
+    align-items: center;
+}
+
+.order-customer-info i {
+    margin-right: 5px;
+    color: var (--light-text);
+}
+
+.delivery-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.delivery-icon-text i {
+    margin-right: 4px;
+    color: var(--primary-color);
+}
+
+.delivery-details {
+    color: var (--light-text);
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid var(--light-text);
+    width: 100%;
+    margin: 8px 0;
+}
+
+.order-actions {
+    text-align: right;
+}
+
+   .update-order-form {
+    display: block;
+    justify-content: right;
+    align-items: center;
+    justify-content: right;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.status-btn, .status-btn-r {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'proxima-nova';
+    transition: background 0.3s;
+}
+
+.status-btn {
+    background: var(--agree);
+    color: white;
+}
+
+.status-btn-r {
+    background: var(--accent-color);
+    color: white;
+    margin-left: 5px;
+}
+
+.status-btn:hover {
+    background: var(--agree);
+}
+
+.status-btn-r:hover {
+    background: var(--accent-color);
+}
+
+.status-btn:disabled, .status-btn-r:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* Стили для файлового менеджера */
+.file-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    border-bottom: 1px solid var(--light-text);
+}
+
+.file-name {
+    flex-grow: 1;
+}
+
+.file-delete-btn {
+    padding: 4px 8px;
+    background-color: var(--accent-color);
+    color: var(--white);
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.file-delete-btn:hover {
+    background-color: var(--primary-dark);
+}
+
+/* Стили для управления дизайном */
+
+
+
+/* Стили для файлового менеджера - административная панель */
+.file-manager-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.file-browser {
+    display: none;
+}
+
+.file-list-container {
+    border: 1px solid var(--light-text);
+    padding: 10px;
+    max-height: 200px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+.file-upload-group {
+    margin-bottom: 15px;
+}
+
+.file-upload-group input[type="file"] {
+    margin-bottom: 10px;
+}
+
+/* Стили для элементов файлового менеджера */
+.file-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    border-bottom: 1px solid var(--light-text);
+}
+
+.file-name {
+    flex-grow: 1;
+}
+
+.file-delete-btn {
+    padding: 4px 8px;
+    background-color: var(--accent-color);
+    color: var(--white);
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.file-delete-btn:hover {
+    background-color: var(--primary-dark);
+}
+
+/* Стили для управления дизайном */
+
+.cancel{
+    background-color: var(--primary-dark);
+}
+
+.design-buttons {
+    display: flex;
+    gap: 15px 10px;
+    flex-wrap: wrap;
+    position: relative;
+    margin-bottom: 3%;
+}
+
+.file-manager-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.file-browser {
+    display: none;
+}
+
+.file-list-container {
+    border: 1px solid var(--light-text);
+    padding: 10px;
+    max-height: 300px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.file-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid var(--light-text);
+    gap: 10px;
+}
+
+.file-item:last-child {
+    border-bottom: none;
+}
+
+.file-item.folder {
+    background-color: rgba(205, 23, 25, 0.05);
+}
+
+.file-item.empty, .file-item.error {
+    justify-content: center;
+    color: var(--light-text);
+    font-style: italic;
+}
+
+.file-icon {
+    font-size: 18px;
+    width: 24px;
+    text-align: center;
+}
+
+.file-name {
+    flex-grow: 1;
+    font-weight: 500;
+}
+
+.file-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.file-open-btn, .file-delete-btn {
+    padding: 4px 8px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.file-open-btn {
+    background-color: var(--agree);
+    color: white;
+}
+
+.file-delete-btn {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.file-open-btn:hover {
+    background-color: #45a049;
+}
+
+.file-delete-btn:hover {
+    background-color: #d32f2f;
+}
+
+.file-navigation {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.current-folder {
+    font-weight: 600;
+    background-color: var(--bg-light);
+    padding: 8px 12px;
+    border-radius: 4px;
+    margin-top: 20px;
+    width: 50%;
+    flex-grow: 1;
+}
+
+.folder-actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+/* Стили для управления шрифтами и цветами */
+.font-controls, .color-controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.font-control, .color-control {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border: 1px solid var(--light-text);
+    border-radius: 5px;
+}
+
+.font-control label, .color-control label {
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.font-selector {
+    padding: 8px;
+    border: 1px solid var(--light-text);
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+.color-value {
+    font-size: 12px;
+    color: var(--light-text);
+    margin-top: 5px;
+}
+
+
+.admin-checkout-btn {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: 'Inter';
+}
+
+.admin-checkout-btn:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.admin-checkout-btn.cancel {
+    background-color: var (--light-text);
+    margin-left: 10px;
+}
+
+.admin-checkout-btn.cancel:hover {
+    background-color: var (--light-text);
+}
+
+.color {
+    height: 50px;
+}
+
+/* Стили для управления названием проекта */
+.project-name-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.project-name-control label {
+    font-weight: 600;
+    min-width: 80px;
+}
+
+.project-name-control input {
+    flex: 1;
+    min-width: 200px;
+    padding: 10px;
+    border: 1px solid var(--light-text);
+    border-radius: 4px;
+}
+
+.project-name-control button {
+    margin: 0;
+}
+
+/* Добавьте это в ваш CSS файл */
+.upload-progress {
+    margin-top: 10px;
+    display: none;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background: #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background: #4CAF50;
+    width: 0%;
+    transition: width 0.3s;
+}
+
+.progress-text {
+    text-align: center;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+/* Стиль для кнопки во время загрузки */
+.uploading {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.account-admin {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 11px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 100;
+    transition: background-color 0.3s;
+    margin: 100px 10px 10px 0;
+    font-size: 25px;
+}
+
+.account-owner {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0px 13px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 100;
+    transition: background-color 0.3s;
+    margin: 100px 0 10px 0;
+    font-size: 28px;
+}

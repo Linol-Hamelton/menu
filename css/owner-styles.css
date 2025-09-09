@@ -1,0 +1,249 @@
+* owner-styles.css */
+.owner-page .account-container {
+    max-width: 1200px;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.report-controls {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: var(--bg-light);
+    border-radius: 8px;
+}
+
+.report-filter-form {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.report-filter-form .form-group {
+    margin-bottom: 0;
+}
+
+.report-filter-form select {
+    padding: 8px 12px;
+    border: 1px solid var(--light-text);
+    border-radius: 4px;
+    background: var(--white);
+}
+
+.report-content {
+    margin-top: 20px;
+}
+
+/* Стили для графиков */
+.charts-container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 40px;
+    width: 100%;
+}
+
+.chart-container {
+    background: var(--white);
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    margin: 1%;
+    box-sizing: border-box;
+}
+
+.chart-title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 18px;
+    font-family: var(--font-heading);
+}
+
+.chart-bars {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-evenly;
+    height: 250px;
+    padding: 15px 0;
+    border-bottom: 2px solid var(--light-text);
+    position: relative;
+    gap: 12px;
+    overflow-x: auto;
+    width: 100%;
+}
+
+.chart-bars-inner {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    height: 100%;
+    min-width: max-content; /* важно - не дает сжиматься */
+    padding: 0 20px;
+}
+
+.chart-bar {
+    flex: 0 0 auto; /* убираем flex:1 чтобы не растягивались */
+    width: 40px;
+    position: relative;
+    transition: all 0.6s cubic-bezier(0.6, 0, .2, 1);
+    border-radius: 6px 6px 0 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.chart-bar:hover {
+    transform: translateY(-8px) scale(1.08);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    z-index: 10;
+}
+
+.chart-bar-value {
+    position: absolute;
+    top: -15px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-color);
+    background: var(--white);
+    padding: 4px 8px;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    white-space: nowrap;
+    font-family: var(--font-text);
+}
+
+.chart-bar-label {
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--light-text);
+    background: var(--white);
+    text-align: center;
+    min-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-family: var(--font-text);
+    font-weight: 700;
+}
+
+/* Анимация появления столбцов */
+@keyframes chartBarAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.chart-bar {
+    animation: chartBarAppear 0.8s ease forwards;
+}
+
+.chart-bar:nth-child(1) { animation-delay: 0.1s; }
+.chart-bar:nth-child(2) { animation-delay: 0.2s; }
+.chart-bar:nth-child(3) { animation-delay: 0.3s; }
+.chart-bar:nth-child(4) { animation-delay: 0.4s; }
+.chart-bar:nth-child(5) { animation-delay: 0.5s; }
+.chart-bar:nth-child(6) { animation-delay: 0.6s; }
+
+/* Адаптивность для таблиц отчетов */
+@media (max-width: 768px) {
+    .report-filter-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .report-filter-form .form-group {
+        width: 100%;
+    }
+    
+    .report-filter-form select {
+        width: 100%;
+    }
+
+    .charts-container {
+        margin-bottom: 80px;
+    }
+
+    .chart-container {
+        padding: 20px 15px;
+    }
+
+    .chart-bars {
+        height: 200px;
+        gap: 8px;
+    }
+
+    .chart-bar {
+        min-width: 35px;
+        max-width: 60px;
+    }
+
+    .chart-bar-value {
+        font-size: 11px;
+        top: -15px;
+        padding: 3px 6px;
+    }
+
+    .chart-bar-label {
+        font-size: 10px;
+        margin-top: 6px;
+    }
+
+    .chart-title {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .chart-bars {
+        height: 180px;
+        gap: 6px;
+    }
+
+    .chart-bar {
+        min-width: 30px;
+        max-width: 50px;
+    }
+
+    .chart-bar-value {
+        font-size: 10px;
+        top: -15px;
+        padding: 2px 5px;
+    }
+
+    .chart-bar-label {
+        font-size: 9px;
+        margin-top: 5px;
+    }
+
+    .chart-container {
+        padding: 15px 12px;
+    }
+}
+
+/* Дополнительные стили для лучшего отображения */
+.chart-bars::-webkit-scrollbar {
+    height: 6px;
+}
+
+.chart-bars::-webkit-scrollbar-track {
+    background: var(--bg-light);
+    border-radius: 3px;
+}   
+
+.chart-bars::-webkit-scrollbar-thumb {
+    background: var(--light-text);
+    border-radius: 3px;
+}
+
+.chart-bars::-webkit-scrollbar-thumb:hover {
+    background: var(--text-color);
+}
